@@ -4,6 +4,7 @@ from typing import TYPE_CHECKING
 
 from archinfo import Arch
 
+from .deobfuscator.deflattening import Deflattening
 from .optimization_pass import OptimizationPassStage
 from .stack_canary_simplifier import StackCanarySimplifier
 from .base_ptr_save_simplifier import BasePointerSaveSimplifier
@@ -82,6 +83,7 @@ ALL_OPTIMIZATION_PASSES = [
     InlinedStrlenSimplifier,
     StaticVVarRewriter,
     EagerStdStringEvalPass,
+    Deflattening,
 ]
 
 # these passes may duplicate code to remove gotos or improve the structure of the graph

@@ -27,6 +27,7 @@ from angr.analyses.decompiler.optimization_passes import (
     DetermineLoadSizes,
     PostStructuringPeepholeOptimizationPass,
     EagerStdStringConcatenationPass,
+    Deflattening,
 )
 
 
@@ -59,6 +60,7 @@ preset_fast = DecompilationPreset(
         DetermineLoadSizes,
         PostStructuringPeepholeOptimizationPass,
         EagerStdStringConcatenationPass,
+        Deflattening,
     ],
 )
 
